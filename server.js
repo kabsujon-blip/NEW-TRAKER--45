@@ -244,4 +244,3 @@ server.listen(TCP_PORT, '0.0.0.0', () => {
   console.log(`[JT808] TCP Server listening on port ${TCP_PORT}`);
   console.log('[JT808] Base44 Webhook:', BASE44_WEBHOOK || 'NOT SET');
 });
-📄 Dockerfile
